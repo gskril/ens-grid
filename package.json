@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "update-names": "bun scripts/update-names.ts"
   },
   "dependencies": {
     "@tanstack/react-router": "1.170.31",
