@@ -1,5 +1,5 @@
 // Names with avatars, filtered to those unexpired as of 2026-12-07
-// Expiry derived from gskril/ens-data (snapshot through 2026-11-30) via scripts/update-names.ts
+// Expired names removed using gskril/ens-data (snapshot through 2026-11-30)
 export const ensNames: string[] = [
   'stylin.eth',
   'tardfiwhale.eth',
